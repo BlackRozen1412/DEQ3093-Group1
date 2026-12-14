@@ -64,5 +64,5 @@ EduTracker is a Flutter mobile application that helps university students record
 
 | Role | Name | Decision | Date |
 |---|---|---|---|
-| Project Manager | [Nama R1] | Approved | 9/12/2026 |
-| System / Security Architect | [Nama R4] | Approved | 9/12/2026 |
+| Project Manager | Haya | Approved | 9/12/2026 |
+| System / Security Architect | Asyraf | Approved | 9/12/2026 |
