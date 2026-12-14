@@ -6,8 +6,8 @@
 | CI ID | CI-REQ-001 |
 | Version | 1.0 |
 | Baseline | v1.0.0-req |
-| Prepared by | [Nama R4], System / Security Architect |
-| Approved by | [Nama R1], Project Manager |
+| Prepared by | Asyraf, System / Security Architect |
+| Approved by | Haya, Project Manager |
 | Date | 9 December 2026 |
 | Status | Approved |
 
