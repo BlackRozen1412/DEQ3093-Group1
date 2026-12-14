@@ -6,7 +6,7 @@
 | CI ID | CI-REQ-002 |
 | Version | 1.0 |
 | Baseline | v1.0.0-req |
-| Prepared by | Haya ], Project Manager |
+| Prepared by | Haya, Project Manager |
 | Date | 9 December 2026 |
 
 ## Student
