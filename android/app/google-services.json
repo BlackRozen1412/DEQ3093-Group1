@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "187921583611",
+    "project_id": "student-assignment-track-33d67",
+    "storage_bucket": "student-assignment-track-33d67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187921583611:android:ca98b03007918d87b0cf5e",
+        "android_client_info": {
+          "package_name": "com.example.assignment_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187921583611-8bk5as56a9bpa80j6oeoe2uji9kmi5l9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBskXVufDp8uqdej7XUUPavsX2_vwh11qk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187921583611-8bk5as56a9bpa80j6oeoe2uji9kmi5l9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "187921583611-82d2h15s4k0ea7imk6vi738nhiufk6at.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.assignmentTracker"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187921583611:android:3a80aeb7059ff161b0cf5e",
+        "android_client_info": {
+          "package_name": "com.example.student_assignment_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187921583611-0a5jadifa1tkism20pnsvhscs4tkaf0r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.student_assignment_tracker",
+            "certificate_hash": "04f645e49ea9ca5cc3af7a63facf3ef260588573"
+          }
+        },
+        {
+          "client_id": "187921583611-8bk5as56a9bpa80j6oeoe2uji9kmi5l9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBskXVufDp8uqdej7XUUPavsX2_vwh11qk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187921583611-8bk5as56a9bpa80j6oeoe2uji9kmi5l9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "187921583611-82d2h15s4k0ea7imk6vi738nhiufk6at.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.assignmentTracker"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

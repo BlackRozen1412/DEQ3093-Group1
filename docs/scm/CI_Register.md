@@ -43,3 +43,10 @@
 |---|---|---|---|---|---|
 | | | | | | |
 
+| Item | Detail |
+|---|---|
+| Project | EduTracker |
+| Version | 1.0 |
+| Maintained by | [Hayatun Syamilah Binti Haidzir Sham], Configuration Manager |
+| Date | [16/12/2026] |
+
