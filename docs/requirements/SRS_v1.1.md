@@ -4,11 +4,11 @@
 |---|---|
 | Project | EduTracker: Student Assignment Tracking Mobile Application |
 | CI ID | CI-REQ-001 |
-| Version | 1.0 |
-| Baseline | v1.0.0-req |
+| Version | 1.1 |
+| Baseline | v1.1.0 |
 | Prepared by | Asyraf, System / Security Architect |
 | Approved by | Haya, Project Manager |
-| Date | 9 December 2026 |
+| Date | 18 December 2026 |
 | Status | Approved |
 
 ## 1. Introduction
@@ -43,7 +43,7 @@ EduTracker is a Flutter mobile application that helps university students record
 | FR-09 | The system shall provide a settings page for account and application preferences. | Low |
 | FR-10 | The system shall send notifications when an assignment is due soon or overdue. | Medium |
 | FR-11 | The system shall allow users to log out and return to the login screen. | High |
-| FR-12 | The system shall allow the student to export their own assignment list (tittle, subject, due date, status) into a PDF file that can be saved, printed or shared | Medium |
+| FR-12 | The system shall allow the student to export their own assignment list (title, subject, due date, status) into a PDF file that can be saved, printed or shared | Medium |
 
 ## 3. Non Functional Requirements
 
