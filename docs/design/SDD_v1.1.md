@@ -5,7 +5,7 @@
 | Project | EduTracker: Student Assignment Tracking Mobile Application |
 | CI ID | CI-DES-004 |
 | Version | 1.1 |
-| Baseline | v1.0.0-des |
+| Baseline | v1.1.0 |
 | Prepared by | asyraf, System / Security Architect |
 | Approved by | haya, Project Manager |
 | Date | 18 December 2026 |
@@ -15,7 +15,7 @@
 ## 1. Introduction
 
 ### 1.1 Purpose
-This document describes how EduTracker is designed to meet the requirements in SRS v1.0. It forms part of the Design Baseline (v1.0.0-des). Any design change after this baseline must go through the formal Change Request process.
+This document describes how EduTracker is designed to meet the requirements in SRS v1.1. It forms part of the Design Baseline (v1.1.0), including Section 3.8 added under CR-002. Any design change after this baseline must go through the formal Change Request process.
 
 ### 1.2 Scope
 EduTracker is a Flutter mobile application for Android that allows a single student user to manage academic assignments through authentication, a dashboard, assignment CRUD, a calendar view, settings, deadline notifications and logout.
