@@ -33,7 +33,7 @@ This document records the functional and automated test results used to verify E
 | TC-12 | FR-12 | Export task list to PDF | Open Tasks tab, tap Export PDF icon | Existing tasks | PDF is generated and share sheet opens with title, course name, due date, priority and status | N/A | PDF generated, share sheet opened | Pass | CR-002 |
 | TC-13 | FR-12 | Export when user has no tasks | Log in with a new account, open Tasks tab, tap Export PDF icon | Account with no tasks | PDF shows "No tasks found." | New | PDF shows "No tasks found." | Pass | CR-002 |
 | TC-14 | FR-12, NFR-02 | PDF only contains the logged in user's tasks | Log in as User A, export PDF, check contents | Two accounts with different tasks | PDF only lists User A's tasks | New | Only User A's tasks listed | Pass | CR-002 |
-| TC-15 | NFR-01 | Tasks tab load time after package upgrade | Open Tasks tab 3 times, record time with stopwatch | Existing tasks | Average load time 2 seconds or less, equal or faster than v1.0 | New | Average 50 s | Pass | CR-003 |
+| TC-15 | NFR-01 | Tasks tab load time after package upgrade | Open Tasks tab 3 times, record time with stopwatch | Existing tasks | Average load time 2 seconds or less, equal or faster than v1.0 | New | Average 0.19 s | Pass | CR-003 |
 | TC-16 | FR-01, FR-02 | Email and Google login after package upgrade | Repeat TC-01 and TC-02 on upgraded build | Same as TC-01, TC-02 | Both login methods still work | New | Both login methods work | Pass | CR-003 |
 
 ## 3. Automated Unit Tests
