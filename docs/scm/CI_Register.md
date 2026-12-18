@@ -23,20 +23,20 @@
 
 | CI ID | Name | Type | Location | Version | Owner | Baseline | Status |
 |---|---|---|---|---|---|---|---|
-| CI-REQ-001 | Software Requirement Specification | Requirement | docs/requirements/SRS_v1.0.md | 1.0 | System Architect | v1.0.0-req | Baselined |
-| CI-REQ-002 | User Requirements | Requirement | docs/requirements/UserReq_v1.0.md | 1.0 | Project Manager | v1.0.0-req | Baselined |
-| CI-DES-001 | System Architecture Diagram | Design | docs/design/Architecture_v1.0.png | 1.0 | System Architect | v1.0.0-des | Baselined |
-| CI-DES-002 | Entity Relationship Diagram | Design | docs/design/ERD_v1.0.png | 1.0 | System Architect | v1.0.0-des | Baselined |
-| CI-DES-003 | Use Case Diagram | Design | docs/design/UseCase_v1.0.png | 1.0 | System Architect | v1.0.0-des | Baselined |
-| CI-DES-004 | Software Design Document | Design | docs/design/SDD_v1.0.md | 1.0 | System Architect | v1.0.0-des | Baselined |
-| CI-SRC-001 | Authentication Module | Source Code | lib/utils/validators.dart, lib/screens/login_screen.dart | 1.0 | Lead Developer | v1.0.0-prod | Baselined |
-| CI-SRC-002 | Assignment, Dashboard and Calendar Modules | Source Code | lib/ | 1.0 | Lead Developer | v1.0.0-prod | Baselined |
-| CI-CFG-001 | CI Pipeline Configuration | Configuration (YAML) | .github/workflows/ci.yml | 1.0 | QA Lead | v1.0.0-prod | Baselined |
-| CI-CFG-002 | Package Configuration | Configuration (YAML) | pubspec.yaml | 1.0 | Lead Developer | v1.0.0-prod | Baselined |
-| CI-DB-001 | Firestore Security Rules | Database Script | database/firestore.rules | 1.0 | System Architect | v1.0.0-prod | Baselined |
-| CI-TST-001 | Test Case Document | Test | docs/test/TestCases_v1.0.md | 1.0 | QA Lead | v1.0.0-prod | Baselined |
-| CI-TST-002 | Automated Unit Tests | Test | test/validators_test.dart | 1.0 | QA Lead | v1.0.0-prod | Baselined |
-| CI-DOC-001 | Release Notes | Release Document | RELEASE_NOTES_v1.0.0.md | 1.0 | Configuration Manager | v1.0.0-prod | Baselined |
+| CI-REQ-001 | Software Requirement Specification | Requirement | docs/requirements/SRS_v1.0.md | 1.1 | System Architect | v1.0.0-req | Baselined |
+| CI-REQ-002 | User Requirements | Requirement | docs/requirements/UserReq_v1.0.md | 1.1 | Project Manager | v1.0.0-req | Baselined |
+| CI-DES-001 | System Architecture Diagram | Design | docs/design/Architecture_v1.0.png | 1.1 | System Architect | v1.0.0-des | Baselined |
+| CI-DES-002 | Entity Relationship Diagram | Design | docs/design/ERD_v1.0.png | 1.1 | System Architect | v1.0.0-des | Baselined |
+| CI-DES-003 | Use Case Diagram | Design | docs/design/UseCase_v1.0.png | 1.1 | System Architect | v1.0.0-des | Baselined |
+| CI-DES-004 | Software Design Document | Design | docs/design/SDD_v1.0.md | 1.1 | System Architect | v1.0.0-des | Baselined |
+| CI-SRC-001 | Authentication Module | Source Code | lib/utils/validators.dart, lib/screens/login_screen.dart | 1.1 | Lead Developer | v1.0.0-prod | Baselined |
+| CI-SRC-002 | Assignment, Dashboard and Calendar Modules | Source Code | lib/ | 1.1 | Lead Developer | v1.0.0-prod | Baselined |
+| CI-CFG-001 | CI Pipeline Configuration | Configuration (YAML) | .github/workflows/ci.yml | 1.1 | QA Lead | v1.0.0-prod | Baselined |
+| CI-CFG-002 | Package Configuration | Configuration (YAML) | pubspec.yaml | 1.1 | Lead Developer | v1.0.0-prod | Baselined |
+| CI-DB-001 | Firestore Security Rules | Database Script | database/firestore.rules | 1.1 | System Architect | v1.0.0-prod | Baselined |
+| CI-TST-001 | Test Case Document | Test | docs/test/TestCases_v1.0.md | 1.1 | QA Lead | v1.0.0-prod | Baselined |
+| CI-TST-002 | Automated Unit Tests | Test | test/validators_test.dart | 1.1 | QA Lead | v1.0.0-prod | Baselined |
+| CI-DOC-001 | Release Notes | Release Document | RELEASE_NOTES_v1.0.0.md | 1.1.0 | Configuration Manager | v1.0.0-prod | Baselined |
 
 ## 3. Change History
 | Date | CI ID | Old Version | New Version | Change Request | Changed by |
