@@ -4,13 +4,13 @@
 |---|---|
 | Project | EduTracker: Student Assignment Tracking Mobile Application |
 | CI ID | CI-DES-004 |
-| Version | 1.0 |
+| Version | 1.1 |
 | Baseline | v1.0.0-des |
 | Prepared by | asyraf, System / Security Architect |
 | Approved by | haya, Project Manager |
-| Date | 9 December 2026 |
+| Date | 18 December 2026 |
 | Status | Approved |
-| Related Documents | SRS v1.0 (CI-REQ-001), Architecture Diagram (CI-DES-001), ERD (CI-DES-002), Use Case Diagram (CI-DES-003) |
+| Related Documents | SRS v1.1 (CI-REQ-001), Architecture Diagram (CI-DES-001), ERD (CI-DES-002), Use Case Diagram (CI-DES-003) |
 
 ## 1. Introduction
 
