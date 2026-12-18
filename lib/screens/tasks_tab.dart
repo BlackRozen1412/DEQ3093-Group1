@@ -4,6 +4,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'add_task_screen.dart';
 import 'edit_task_screen.dart';
 import '../services/notification_service.dart';
+import '../services/pdf_export_service.dart';
 
 class TasksTab extends StatefulWidget {
   const TasksTab({super.key});
@@ -87,6 +88,22 @@ class _TasksTabState extends State<TasksTab> {
 
   Future<void> _deleteTask(String taskId) async {
     await _tasksRef().doc(taskId).delete();
+  }
+
+  Future<void> _exportPdf() async {
+    try {
+      final snap = await _tasksRef().orderBy('dueDate').get();
+      final data = snap.docs.map((d) => d.data()).toList();
+      await PdfExportService.exportTasks(data);
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Failed to export PDF, please try again'),
+          backgroundColor: Colors.red,
+        ),
+      );
+    }
   }
 
   Widget _topButton({
@@ -716,6 +733,11 @@ class _TasksTabState extends State<TasksTab> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.end,
                   children: [
+                    _topButton(
+                      icon: Icons.picture_as_pdf,
+                      onTap: _exportPdf,
+                    ),
+                    const SizedBox(width: 12),
                     _topButton(
                       icon: Icons.add_rounded,
                       onTap: _openAddTask,
