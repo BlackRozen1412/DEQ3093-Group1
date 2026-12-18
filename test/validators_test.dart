@@ -28,5 +28,13 @@ void main() {
     test('UT-06 accepts 6 character password', () {
       expect(Validators.password('abc123'), isNull);
     });
+
+    test('UT-07 accepts valid password longer than 8 characters (CR-001)', () {
+      expect(Validators.password('Student@2026'), isNull);
+    });
+
+    test('UT-08 accepts 9 character password boundary (CR-001)', () {
+      expect(Validators.password('abc123456'), isNull);
+    });
   });
 }
