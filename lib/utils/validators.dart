@@ -14,7 +14,7 @@ class Validators {
     if (value == null || value.isEmpty) {
       return 'Password is required';
     }
-    if (value.length < 6 || value.length > 8) {
+    if (value.length < 6) {
       return 'Invalid password';
     }
     return null;
